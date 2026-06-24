@@ -1,0 +1,260 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap');
+
+
+.form-group-ui {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	font-family: 'jost';
+	max-width: 400px; /* Adjust as needed */
+}
+
+.form-label-ui {
+	font-size: 14px;
+	font-weight: 500;
+	color: #4a5568;
+  font-family: 'jost';
+   
+}
+
+.form-ui {
+	width: 100%;
+	padding: 10px 15px;
+	font-size: 1rem;
+		font-weight: 400;
+		line-height: 1.5;
+		color: #212529;
+		font-family: 'Jost';
+		border: 1.5px solid #ddd; /* Soft border */
+		border-radius: 6px;
+		transition: all 0.2s ease-in-out;
+		outline: none;
+		appearance: none;
+		color:#333 ;
+}
+
+/* Hover State */
+.form-ui:hover {
+	border-color: #94a3b8;
+}
+.MainDivflexrow select {
+	width:332px;
+}
+
+
+/* Focus State - Matching your blue-green glow */
+.form-ui:focus {
+	background-color: #ffffff;
+outline: none;
+	box-shadow: 0 0 0 3px rgba(135, 206, 250, 0.7);
+	border-color: #2b4595;
+}
+
+/* Select Box Specifics */
+select.form-ui {
+	cursor: pointer;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%234b5563' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: right 12px center;
+	background-size: 16px;
+	padding-right: 40px;
+}
+
+/* Placeholder color */
+.form-ui::placeholder {
+	color: #9ca3af;
+}
+.form-label {
+    font-weight: 500;
+    color: #1c355e;
+    margin-bottom: 5px;
+}
+
+
+.bold-alert {
+  display: flex;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 12px;
+  max-width: 480px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+  font-family: 'jost';
+  border: 1px solid #f0f0f0;
+  /*  */
+  position: relative;
+  top:32%;
+  margin: 10px auto;
+  animation: slideInalert 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes slideInalert {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+/* The "Big" Icon Section */
+.alert-accent-box {
+  width: 50px;
+  height: 50px;
+  background: #fff8ed; /* Soft Warning Tint */
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f59e0b;
+  flex-shrink: 0;
+  margin-top: 8px;
+  box-shadow:0 0px 1px rgb(177 142 27 / 36%);
+}
+
+.alert-accent-box svg {
+  width: 32px;
+  height: 32px;
+}
+
+/* The Content Section */
+.alert-body {
+  padding: 12px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+.alert-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.alert-msg {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+.common-data-table {
+    width: 90%;
+    border-collapse: collapse;
+    margin: 1rem 5%;
+}
+.commoncheckbox {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    background-color:white;
+    cursor: pointer;
+    display: inline-grid;
+    place-content: center;
+    transition: all 0.2s ease-in-out;
+    margin: 0; /* Reset default margins */
+}
+
+.commoncheckbox::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    transform: scale(0);
+    transition: 120ms transform ease-in-out;
+    background-color: #1c355e;
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+.commoncheckbox:checked {
+    border-color: var(--primary);
+    background-color: var(--selection-bg);
+}
+
+.commoncheckbox:checked::before { transform: scale(1); }
+
+.commoncheckbox:hover {
+	border-color: #1c355e;
+}
+
+.commoncheckbox:focus {
+	outline: 2px solid #c7d2fe;
+	outline-offset: 2px;
+}
+/* --- 5. Checkboxes & Radio --- */
+
+.commonradio-group { display: flex; }
+.commonradio-group input[type="radio"] { display: none; }
+
+.commonradio-group label {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    margin: 5px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.radio-dot {
+    height: 18px;
+    width: 18px;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+    margin-right: 12px;
+    position: relative;
+}
+
+.commonradio-group input[type="radio"]:checked + label {
+    border-color: #1c355e;
+    color: #1c355e;
+    background-color: #f0f7ff;
+}
+
+.commonradio-group input[type="radio"]:checked + label .radio-dot {
+    background-color: #1c355e;
+    border-color: #1c355e;
+}
+
+.radio-dot::after {
+    content: "";
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    width: 8px; height: 8px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.commonradio-group input[type="radio"]:checked + label .radio-dot::after {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.toast-close2 {
+  margin-left: auto;
+  align-self: flex-start;
+  background: #f1f2f6;
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #b2bec3;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  position: absolute;
+  top:10px;
+  right:10px;
+}
+
+.toast-close2:hover {
+  background: #dfe6e9;
+  color: #2d3436;
+  transform: rotate(90deg);
+}
